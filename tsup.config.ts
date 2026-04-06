@@ -6,5 +6,8 @@ export default defineConfig({
   dts: true,
   clean: true,
   external: ['react'],
-  target: 'es6'
+  target: 'es6',
+  banner: {
+    js: '"use client";'
+  }
 });

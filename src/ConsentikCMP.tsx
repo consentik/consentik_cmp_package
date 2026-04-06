@@ -1,3 +1,5 @@
+'use client';
+
 import type { ConsentikConfig } from './types';
 import { useConsentik } from './useConsentik';
 
