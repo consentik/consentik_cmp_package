@@ -1,0 +1,8 @@
+src/
+docs/
+coverage/
+*.tsbuildinfo
+jest.config.ts
+tsup.config.ts
+tsconfig.json
+.gitignore
