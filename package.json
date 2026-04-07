@@ -1,6 +1,6 @@
 {
   "name": "consentik-cmp",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "React component and hook for integrating Consentik cookie consent banner",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",

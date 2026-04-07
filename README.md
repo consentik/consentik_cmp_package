@@ -4,6 +4,22 @@ React component and hook for integrating the [Consentik](https://consentik.com) 
 
 Ships with TypeScript declarations.
 
+## Getting Started
+
+Before using this package, you need a Consentik account with a configured site.
+
+### 1. Register an account
+
+Go to [https://cmp.consentik.com/admin/register](https://cmp.consentik.com/admin/register) and create your account.
+
+### 2. Create a site
+
+After logging in, create a new site in the Consentik dashboard. Enter your website domain and configure your consent preferences.
+
+### 3. Get your Site ID and Instance ID
+
+Once your site is created, you can find your **Site ID** and **Instance ID** in the site settings. You will need these values to configure the component.
+
 ## Installation
 
 ```bash
